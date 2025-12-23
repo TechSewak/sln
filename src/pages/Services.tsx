@@ -1,4 +1,4 @@
-import { Video, Siren, Users, Truck, ShieldAlert, UserCheck } from 'lucide-react';
+import { Video, Siren, Users, Truck, ShieldAlert } from 'lucide-react';
 import Card from '../components/common/Card';
 import './Services.css';
 
@@ -15,16 +15,7 @@ const Services = () => {
                 'Investigate all unusual activity at the premises'
             ]
         },
-        {
-            icon: <UserCheck size={40} />,
-            title: 'Lady Security Guard Services',
-            description: 'Traditionally, the security industry is a field that male employees have mainly included. Many ladies have shown attentiveness in security in modern years, creating an opportunity for companies to even the playing field and make room for gender equality in the workplace.',
-            benefits: [
-                'Can go where males cannot (toilets, ladies\' dressing rooms)',
-                'Physically examine women arriving in secured areas',
-                'Can usually resolve difficulties calmly, resulting in less violent outcomes'
-            ]
-        },
+
         {
             icon: <Video size={40} />,
             title: 'CCTV Camera Monitoring',
